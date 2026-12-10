@@ -1,6 +1,6 @@
 # Zhiyang Wang
 
-**Affiliation / 所属机构：** 四川大学匹兹堡学院
+**Affiliation:** Sichuan University-Pittsburgh Institute (SCUPI)
 
 **Email:** [wangzhiyang2@stu.scu.edu.cn](mailto:wangzhiyang2@stu.scu.edu.cn)
 
